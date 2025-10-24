@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-bs-theme="light">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محاضرة تاريخ المدينة - دليل فعاليات المدينة</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Google Font Arabic -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+    }
+
+    .text-primary-custom {
+      color: #2563eb !important;
+    }
+
+    .event-image {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .info-box {
+      background-color: #f8f9fa;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .register-btn {
+      font-size: 1.1rem;
+      padding: 12px 30px;
+    }
+  </style>
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="/darkmode-fix.css">
+</head>
+
+<body>
+
+  <!-- Header - شريط التنقل -->
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body shadow-sm">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+          <img src="logo.svg" alt="دليل فعاليات المدينة" width="28" height="28">
+          <span class="text-primary-custom">دليل فعاليات المدينة</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+            <li class="nav-item"><a class="nav-link" href="events.html">كل الفعاليات</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+          </ul>
+          <button id="themeToggle" class="btn btn-outline-dark ms-lg-3" aria-label="Toggle theme" title="Toggle theme" type="button">
+            <i id="themeIcon" class="bi bi-moon-fill" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <div class="container mt-4 mb-5">
+      
+      <!-- زر العودة -->
+      <div class="mb-3">
+        <a href="events.html" class="btn btn-outline-secondary">
+          <i class="bi bi-arrow-right"></i> العودة للفعاليات
+        </a>
+      </div>
+
+      <div class="row">
+        <!-- العمود الأيمن - تفاصيل الحدث -->
+        <div class="col-lg-8">
+          <!-- صورة الحدث -->
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800" class="event-image mb-4" alt="محاضرة تاريخ المدينة">
+          
+          <!-- عنوان ووصف الحدث -->
+          <h1 class="mb-3">محاضرة تاريخ المدينة</h1>
+          
+          <div class="mb-4">
+            <span class="badge bg-primary me-2">ثقافة</span>
+            <span class="badge bg-secondary">5 نوفمبر 2025</span>
+          </div>
+
+          <h4 class="text-primary-custom">نبذة عن المحاضرة</h4>
+          <p class="lead">
+            رحلة عبر الزمن لاستكشاف تاريخ مدينتنا العريق مع نخبة من المؤرخين المتخصصين
+          </p>
+          
+          <p>
+            تُعد هذه المحاضرة فرصة فريدة للتعرف على التاريخ الغني لمدينتنا، منذ نشأتها وحتى يومنا هذا.
+            سيأخذنا المؤرخون في جولة ممتعة عبر العصور المختلفة، مستعرضين أهم الأحداث التاريخية والشخصيات 
+            البارزة التي ساهمت في بناء وتطوير المدينة.
+          </p>
+
+          <h4 class="text-primary-custom mt-4">محاور المحاضرة</h4>
+          <ul>
+            <li><strong>الجزء الأول:</strong> نشأة المدينة وتأسيسها</li>
+            <li><strong>الجزء الثاني:</strong> المدينة في العصور الوسطى</li>
+            <li><strong>الجزء الثالث:</strong> المدينة الحديثة والتطور العمراني</li>
+            <li><strong>الجزء الرابع:</strong> معالم المدينة التاريخية</li>
+            <li><strong>جلسة نقاش:</strong> أسئلة وأجوبة مع الحضور</li>
+          </ul>
+
+          <h4 class="text-primary-custom mt-4">المحاضرون</h4>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <div class="card">
+                <div class="card-body">
+                  <h5>د. أحمد السيد</h5>
+                  <p class="text-muted mb-2">أستاذ التاريخ - جامعة المدينة</p>
+                  <p class="small mb-0">متخصص في تاريخ المنطقة والحضارات القديمة</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 mb-3">
+              <div class="card">
+                <div class="card-body">
+                  <h5>د. فاطمة حسن</h5>
+                  <p class="text-muted mb-2">باحثة في التراث الحضري</p>
+                  <p class="small mb-0">خبيرة في توثيق المعالم التاريخية</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <h4 class="text-primary-custom mt-4">ماذا ستستفيد؟</h4>
+          <ul>
+            <li>معرفة عميقة بتاريخ المدينة وتراثها</li>
+            <li>فهم أفضل للمعالم التاريخية المحيطة بك</li>
+            <li>مواد تعليمية مجانية (كتيبات ووثائق تاريخية)</li>
+            <li>شهادة حضور معتمدة</li>
+            <li>فرصة للتواصل مع المهتمين بالتاريخ</li>
+          </ul>
+
+          <div class="alert alert-warning mt-4">
+            <i class="bi bi-exclamation-triangle me-2"></i>
+            <strong>تنبيه:</strong> عدد المقاعد محدود، يُرجى التسجيل المبكر لضمان مكانك!
+          </div>
+        </div>
+
+        <!-- العمود الأيسر - معلومات التسجيل -->
+        <div class="col-lg-4">
+          <!-- معلومات الحدث -->
+          <div class="card mb-4">
+            <div class="card-body">
+              <h5 class="card-title text-primary-custom">معلومات المحاضرة</h5>
+              
+              <div class="info-box">
+                <p class="mb-2">
+                  <i class="bi bi-calendar3 text-primary"></i>
+                  <strong> التاريخ:</strong><br>
+                  الثلاثاء، 5 نوفمبر 2025
+                </p>
+              </div>
+
+              <div class="info-box">
+                <p class="mb-2">
+                  <i class="bi bi-clock text-primary"></i>
+                  <strong> الوقت:</strong><br>
+                  من 6:30 مساءً حتى 9:00 مساءً
+                </p>
+              </div>
+
+              <div class="info-box">
+                <p class="mb-2">
+                  <i class="bi bi-geo-alt text-primary"></i>
+                  <strong> المكان:</strong><br>
+                  المكتبة الوطنية<br>
+                  القاعة الكبرى - الطابق الثاني
+                </p>
+              </div>
+
+              <div class="info-box">
+                <p class="mb-2">
+                  <i class="bi bi-ticket-perforated text-primary"></i>
+                  <strong> رسوم الدخول:</strong><br>
+                  مجاني تماماً
+                </p>
+              </div>
+
+              <div class="info-box">
+                <p class="mb-2">
+                  <i class="bi bi-person-check text-primary"></i>
+                  <strong> المقاعد المتاحة:</strong><br>
+                  <span class="text-danger">25 مقعد متبقي من 150</span>
+                </p>
+              </div>
+
+              <div class="info-box">
+                <p class="mb-0">
+                  <i class="bi bi-people text-primary"></i>
+                  <strong> المنظم:</strong><br>
+                  المكتبة الوطنية<br>
+                  بالتعاون مع جامعة المدينة
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- زر التسجيل -->
+          <div class="card mb-4">
+            <div class="card-body text-center">
+              <h5 class="mb-3">سجل الآن!</h5>
+              <button class="btn btn-primary register-btn w-100 mb-2" onclick="registerForEvent()">
+                <i class="bi bi-pencil-square"></i> التسجيل في المحاضرة
+              </button>
+              <button class="btn btn-outline-secondary w-100 mb-2" onclick="addToCalendar()">
+                <i class="bi bi-calendar-plus"></i> إضافة للتقويم
+              </button>
+              <button class="btn btn-outline-info w-100">
+                <i class="bi bi-share"></i> مشاركة
+              </button>
+            </div>
+          </div>
+
+          <!-- معلومات التواصل -->
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title text-primary-custom">للاستفسار</h5>
+              <p class="mb-2">
+                <i class="bi bi-telephone"></i> +963 11 456 7890
+              </p>
+              <p class="mb-2">
+                <i class="bi bi-envelope"></i> library@cityevents.com
+              </p>
+              <p class="mb-0">
+                <i class="bi bi-clock"></i> من 9 ص - 5 م
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- قسم الفعاليات المشابهة -->
+      <div class="row mt-5">
+        <div class="col-12">
+          <h3 class="mb-4">فعاليات ثقافية أخرى</h3>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" class="card-img-top" alt="ندوة أدبية" style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+              <span class="badge bg-primary mb-2">ثقافة</span>
+              <h5 class="card-title">ندوة الأدب العربي المعاصر</h5>
+              <p class="text-muted small">25 سبتمبر 2025 - المركز الثقافي</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">التفاصيل</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400" class="card-img-top" alt="معرض فنون" style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+              <span class="badge bg-primary mb-2">ثقافة</span>
+              <h5 class="card-title">معرض الفنون التشكيلية</h5>
+              <p class="text-muted small">12 أكتوبر 2025 - متحف الفنون</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">التفاصيل</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400" class="card-img-top" alt="مهرجان" style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2">عائلي</span>
+              <h5 class="card-title">مهرجان الطعام الشرقي</h5>
+              <p class="text-muted small">2 نوفمبر 2025 - ساحة المهرجانات</p>
+              <a href="event-food-festival.html" class="btn btn-sm btn-outline-primary">التفاصيل</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5><i class="bi bi-calendar-event"></i> دليل فعاليات المدينة</h5>
+          <p>دليلك الشامل لأفضل الفعاليات المحلية</p>
+          <p class="mb-1"><i class="bi bi-telephone"></i> +963 11 123 4567</p>
+          <p class="mb-1"><i class="bi bi-envelope"></i> info@cityevents.com</p>
+        </div>
+        <div class="col-md-6">
+          <h5>روابط سريعة</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-white-50">الرئيسية</a></li>
+            <li><a href="events.html" class="text-white-50">كل الفعاليات</a></li>
+            <li><a href="about.html" class="text-white-50">عن الدليل</a></li>
+            <li><a href="contact.html" class="text-white-50">اتصل بنا</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr>
+      <div class="row">
+        <div class="col-md-6">
+          <p class="mb-0">&copy; 2025 دليل فعاليات المدينة. جميع الحقوق محفوظة.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <small>المشاركون: محمود العبطة (245368), عبد الستار (233965), حسين (275399), عبد الرحمن (237638), نغم (198919)</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JavaScript للتسجيل -->
+  <script>
+    // دالة التسجيل في المحاضرة
+    function registerForEvent() {
+      var userName = prompt("أدخل اسمك الكامل:");
+      
+      if (userName && userName.trim() !== "") {
+        var userPhone = prompt("أدخل رقم هاتفك:");
+        
+        if (userPhone && userPhone.trim() !== "") {
+          var userEmail = prompt("أدخل بريدك الإلكتروني:");
+          
+          if (userEmail && userEmail.trim() !== "") {
+            alert("شكراً " + userName + "!\n\nتم تسجيلك بنجاح في محاضرة تاريخ المدينة.\n\nستصلك رسالة تأكيد على:\nالبريد: " + userEmail + "\nالهاتف: " + userPhone + "\n\nنتطلع لرؤيتك في المحاضرة!");
+          } else {
+            alert("يرجى إدخال البريد الإلكتروني");
+          }
+        } else {
+          alert("يرجى إدخال رقم الهاتف");
+        }
+      } else {
+        alert("يرجى إدخال الاسم");
+      }
+    }
+
+    // دالة إضافة للتقويم
+    function addToCalendar() {
+      var eventDetails = "الفعالية: محاضرة تاريخ المدينة\n";
+      eventDetails += "التاريخ: 5 نوفمبر 2025\n";
+      eventDetails += "الوقت: 6:30 مساءً\n";
+      eventDetails += "المكان: المكتبة الوطنية";
+      
+      alert("تفاصيل الفعالية:\n\n" + eventDetails + "\n\nيمكنك نسخ هذه التفاصيل وإضافتها إلى تقويمك!");
+    }
+  </script>
+
+  <script src="main.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const toggle = document.getElementById('darkModeToggle');
+  const body = document.body;
+  const savedMode = localStorage.getItem('theme');
+  if (savedMode === 'dark') body.classList.add('dark-mode');
+
+  toggle.addEventListener('click', () => {
+    body.classList.toggle('dark-mode');
+    const theme = body.classList.contains('dark-mode') ? 'dark' : 'light';
+    localStorage.setItem('theme', theme);
+  });
+});
+</script>
+
+<style>
+body.dark-mode {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+.dark-mode header, .dark-mode nav, .dark-mode footer {
+  background-color: #111 !important;
+  color: #fff !important;
+}
+.dark-mode .card, .dark-mode section, .dark-mode div, .dark-mode article {
+  background-color: #1e1e1e !important;
+  color: #fff !important;
+  border-color: #333 !important;
+}
+.dark-mode a { color: #4ea3ff !important; }
+.dark-mode button { background-color: #333 !important; color: #fff !important; }
+.dark-mode input, .dark-mode textarea { background-color: #222 !important; color: #fff !important; }
+.dark-mode .banner, .dark-mode .hero, .dark-mode .blue-section {
+  background-color: #00264d !important;
+  color: #fff !important;
+}
+</style>
+
+  <script src="darkmode.js"></script>
+
+<script>
+(function () {
+  const html = document.documentElement;
+  const btn  = document.getElementById('themeToggle');
+  const icon = document.getElementById('themeIcon');
+  const saved = localStorage.getItem('theme') || 'light';
+  setTheme(saved);
+  btn && btn.addEventListener('click', () => {
+    const next = html.getAttribute('data-bs-theme') === 'light' ? 'dark' : 'light';
+    setTheme(next);
+    localStorage.setItem('theme', next);
+  });
+  function setTheme(mode) {
+    html.setAttribute('data-bs-theme', mode);
+    if (icon) icon.className = mode === 'dark' ? 'bi bi-sun-fill' : 'bi bi-moon-fill';
+  }
+})();
+</script>
+
+</body>
+</html>

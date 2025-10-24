@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>كل الفعاليات - دليل فعاليات المدينة</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Google Font Arabic -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* تطبيق الخط العربي */
+    body {
+      font-family: 'Cairo', sans-serif;
+    }
+
+    /* ألوان المشروع */
+    .bg-primary-custom {
+      background-color: #2563eb !important;
+    }
+    
+    .text-primary-custom {
+      color: #2563eb !important;
+    }
+
+    /* تصميم البطاقات */
+    .event-card {
+      transition: transform 0.3s;
+    }
+    
+    .event-card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* شارات التصنيفات */
+    .badge-culture { background-color: #3b82f6; }
+    .badge-sports { background-color: #10b981; }
+    .badge-music { background-color: #ef4444; }
+    .badge-family { background-color: #f59e0b; }
+
+    /* أدوات الفلترة */
+    .filter-toolbar {
+      background-color: #f8f9fa;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header - شريط التنقل -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-primary-custom" href="index.html">
+          <i class="bi bi-calendar-event"></i>
+          دليل فعاليات المدينة
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">الرئيسية</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="events.html">كل الفعاليات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">عن الدليل</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">اتصل بنا</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    
+    <div class="container mt-4">
+      <h1 class="text-center mb-4">جميع الفعاليات</h1>
+      
+      <!-- أدوات البحث والفلترة -->
+      <div class="filter-toolbar">
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <label class="form-label">البحث في الفعاليات</label>
+            <input type="text" class="form-control" id="searchInput" placeholder="ابحث عن فعالية..." onkeyup="searchEvents()">
+          </div>
+          
+          <div class="col-md-3 mb-3">
+            <label class="form-label">التصنيف</label>
+            <select class="form-select" id="categoryFilter" onchange="filterByCategory()">
+              <option value="">جميع التصنيفات</option>
+              <option value="culture">ثقافة</option>
+              <option value="sports">رياضة</option>
+              <option value="music">موسيقى</option>
+              <option value="family">عائلي</option>
+            </select>
+          </div>
+          
+          <div class="col-md-3 mb-3">
+            <label class="form-label">التاريخ</label>
+            <input type="date" class="form-control" id="dateFilter" onchange="filterByDate()">
+          </div>
+          
+          <div class="col-md-2 mb-3">
+            <label class="form-label">&nbsp;</label>
+            <button class="btn btn-outline-secondary w-100" onclick="resetFilters()">
+              <i class="bi bi-arrow-clockwise"></i> إعادة تعيين
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- قائمة الفعاليات -->
+      <div class="row" id="eventsContainer">
+        
+        <!-- فعالية 1 -->
+        <div class="col-lg-4 col-md-6 mb-4 event-item culture" data-title="ندوة الأدب العربي" data-date="2025-09-25">
+          <div class="card event-card h-100">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" class="card-img-top" alt="ندوة أدبية" style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="badge bg-primary">25 سبتمبر</span>
+                <span class="badge badge-culture">ثقافة</span>
+              </div>
+              <h5 class="card-title">ندوة الأدب العربي المعاصر</h5>
+              <p class="card-text">لقاء مع نخبة من الكتاب والأدباء العرب لمناقشة اتجاهات الأدب الحديث</p>
+              <p class="text-muted"><i class="bi bi-geo-alt"></i> المركز الثقافي - القاعة الكبرى</p>
+              <p class="text-muted"><i class="bi bi-clock"></i> 7:00 مساءً</p>
+              <a href="event1.html" class="btn btn-primary btn-sm">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- فعالية 2 -->
+        <div class="col-lg-4 col-md-6 mb-4 event-item sports" data-title="ماراثون المدينة" data-date="2025-09-30">
+          <div class="card event-card h-100">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400" class="card-img-top" alt="ماراثون" style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="badge bg-primary">30 سبتمبر</span>
+                <span class="badge badge-sports">رياضة</span>
+              </div>
+              <h5 class="card-title">ماراثون المدينة السنوي</h5>
+              <p class="card-text">سباق جري للجميع عبر أهم معالم المدينة التاريخية والحديثة</p>
+              <p class="text-muted"><i class="bi bi-geo-alt"></i> ساحة الحرية - وسط المدينة</p>
+              <p class="text-muted"><i class="bi bi-clock"></i> 6:00 صباحاً</p>
+              <a href="event2.html" class="btn btn-primary btn-sm">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- فعالية 3 -->
+        <div class="col-lg-4 col-md-6 mb-4 event-item music" data-title="أمسية موسيقية" data-date="2025-10-05">
+          <div class="card event-card h-100">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400" class="card-img-top" alt="حفل موسيقي" style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="badge bg-primary">5 أكتوبر</span>
+                <span class="badge badge-music">موسيقى</span>
+              </div>
+              <h5 class="card-title">أمسية موسيقية كلاسيكية</h5>
+              <p class="card-text">عرض موسيقي راقي مع أوركسترا المدينة وأشهر المقطوعات العالمية</p>
+              <p class="text-muted"><i class="bi bi-geo-alt"></i> دار الأوبرا - القاعة الذهبية</p>
+              <p class="text-muted"><i class="bi bi-clock"></i> 8:00 مساءً</p>
+              <a href="event3.html" class="btn btn-primary btn-sm">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- فعالية 4 -->
+        <div class="col-lg-4 col-md-6 mb-4 event-item family" data-title="يوم الأطفال" data-date="2025-10-08">
+          <div class="card event-card h-100">
+            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=400" class="card-img-top" alt="يوم الأطفال" style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="badge bg-primary">8 أكتوبر</span>
+                <span class="badge badge-family">عائلي</span>
+              </div>
+              <h5 class="card-title">يوم الأطفال والعائلة</h5>
+              <p class="card-text">يوم مليء بالألعاب والأنشطة الترفيهية للأطفال وعائلاتهم</p>
+              <p class="text-muted"><i class="bi bi-geo-alt"></i> الحديقة المركزية</p>
+              <p class="text-muted"><i class="bi bi-clock"></i> 10:00 صباحاً</p>
+              <a href="event4.html" class="btn btn-primary btn-sm">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- فعالية 5 -->
+        <div class="col-lg-4 col-md-6 mb-4 event-item culture" data-title="معرض الفنون" data-date="2025-10-12">
+          <div class="card event-card h-100">
+            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400" class="card-img-top" alt="معرض فنون" style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="badge bg-primary">12 أكتوبر</span>
+                <span class="badge badge-culture">ثقافة</span>
+              </div>
+              <h5 class="card-title">معرض الفنون التشكيلية</h5>
+              <p class="card-text">معرض يضم أعمال أشهر الفنانين المحليين والعرب في الفن التشكيلي</p>
+              <p class="text-muted"><i class="bi bi-geo-alt"></i> متحف الفنون الجميلة</p>
+              <p class="text-muted"><i class="bi bi-clock"></i> 9:00 صباحاً</p>
+              <a href="event5.html" class="btn btn-primary btn-sm">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- فعالية 6 -->
+        <div class="col-lg-4 col-md-6 mb-4 event-item music" data-title="ليلة الجاز" data-date="2025-10-22">
+          <div class="card event-card h-100">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=400" class="card-img-top" alt="ليلة جاز" style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="badge bg-primary">22 أكتوبر</span>
+                <span class="badge badge-music">موسيقى</span>
+              </div>
+              <h5 class="card-title">ليلة موسيقى الجاز</h5>
+              <p class="card-text">أمسية موسيقية مع أفضل فرق الجاز المحلية والعالمية</p>
+              <p class="text-muted"><i class="bi bi-geo-alt"></i> نادي الجاز - وسط المدينة</p>
+              <p class="text-muted"><i class="bi bi-clock"></i> 9:00 مساءً</p>
+              <a href="event6.html" class="btn btn-primary btn-sm">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- فعالية 7 -->
+        <div class="col-lg-4 col-md-6 mb-4 event-item sports" data-title="بطولة التنس" data-date="2025-10-28">
+          <div class="card event-card h-100">
+            <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=400" class="card-img-top" alt="بطولة تنس" style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="badge bg-primary">28 أكتوبر</span>
+                <span class="badge badge-sports">رياضة</span>
+              </div>
+              <h5 class="card-title">بطولة التنس المفتوحة</h5>
+              <p class="card-text">منافسات قوية بين أفضل لاعبي التنس في المنطقة</p>
+              <p class="text-muted"><i class="bi bi-geo-alt"></i> نادي التنس الملكي</p>
+              <p class="text-muted"><i class="bi bi-clock"></i> 4:00 عصراً</p>
+              <a href="event7.html" class="btn btn-primary btn-sm">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- فعالية 8 -->
+        <div class="col-lg-4 col-md-6 mb-4 event-item family" data-title="مهرجان الطعام" data-date="2025-11-02">
+          <div class="card event-card h-100">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400" class="card-img-top" alt="مهرجان طعام" style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="badge bg-primary">2 نوفمبر</span>
+                <span class="badge badge-family">عائلي</span>
+              </div>
+              <h5 class="card-title">مهرجان الطعام الشرقي</h5>
+              <p class="card-text">تذوق أشهى الأطباق من مختلف البلدان العربية والشرقية</p>
+              <p class="text-muted"><i class="bi bi-geo-alt"></i> ساحة المهرجانات</p>
+              <p class="text-muted"><i class="bi bi-clock"></i> 12:00 ظهراً</p>
+              <a href="event8.html" class="btn btn-primary btn-sm">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- فعالية 9 -->
+        <div class="col-lg-4 col-md-6 mb-4 event-item culture" data-title="محاضرة التاريخ" data-date="2025-11-05">
+          <div class="card event-card h-100">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400" class="card-img-top" alt="محاضرة تاريخ" style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="badge bg-primary">5 نوفمبر</span>
+                <span class="badge badge-culture">ثقافة</span>
+              </div>
+              <h5 class="card-title">محاضرة تاريخ المدينة</h5>
+              <p class="card-text">رحلة عبر تاريخ مدينتنا مع أشهر المؤرخين</p>
+              <p class="text-muted"><i class="bi bi-geo-alt"></i> المكتبة الوطنية</p>
+              <p class="text-muted"><i class="bi bi-clock"></i> 6:30 مساءً</p>
+              <a href="event9.html" class="btn btn-primary btn-sm">عرض التفاصيل</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5><i class="bi bi-calendar-event"></i> دليل فعاليات المدينة</h5>
+          <p>دليلك الشامل لأفضل الفعاليات المحلية</p>
+          <p class="mb-1"><i class="bi bi-telephone"></i> +963 11 123 4567</p>
+          <p class="mb-1"><i class="bi bi-envelope"></i> info@cityevents.com</p>
+        </div>
+        <div class="col-md-6">
+          <h5>روابط سريعة</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-white-50">الرئيسية</a></li>
+            <li><a href="events.html" class="text-white-50">كل الفعاليات</a></li>
+            <li><a href="about.html" class="text-white-50">عن الدليل</a></li>
+            <li><a href="contact.html" class="text-white-50">اتصل بنا</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr>
+      <div class="row">
+        <div class="col-md-6">
+          <p class="mb-0">&copy; 2025 دليل فعاليات المدينة. جميع الحقوق محفوظة.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <small>المشاركون: أحمد محمد (12345), سارة علي (12346), محمد حسن (12347)</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JavaScript للبحث والفلترة -->
+  <script>
+    // دالة البحث في الفعاليات
+    function searchEvents() {
+      var searchTerm = document.getElementById('searchInput').value.toLowerCase();
+      var eventItems = document.querySelectorAll('.event-item');
+      
+      for (var i = 0; i < eventItems.length; i++) {
+        var item = eventItems[i];
+        var title = item.getAttribute('data-title').toLowerCase();
+        
+        if (title.includes(searchTerm)) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      }
+    }
+
+    // دالة الفلترة حسب التصنيف
+    function filterByCategory() {
+      var selectedCategory = document.getElementById('categoryFilter').value;
+      var eventItems = document.querySelectorAll('.event-item');
+      
+      for (var i = 0; i < eventItems.length; i++) {
+        var item = eventItems[i];
+        
+        if (selectedCategory === '' || item.classList.contains(selectedCategory)) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      }
+    }
+
+    // دالة الفلترة حسب التاريخ
+    function filterByDate() {
+      var selectedDate = document.getElementById('dateFilter').value;
+      var eventItems = document.querySelectorAll('.event-item');
+      
+      for (var i = 0; i < eventItems.length; i++) {
+        var item = eventItems[i];
+        var eventDate = item.getAttribute('data-date');
+        
+        if (selectedDate === '' || eventDate === selectedDate) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      }
+    }
+
+    // دالة إعادة تعيين الفلاتر
+    function resetFilters() {
+      document.getElementById('searchInput').value = '';
+      document.getElementById('categoryFilter').value = '';
+      document.getElementById('dateFilter').value = '';
+      
+      var eventItems = document.querySelectorAll('.event-item');
+      for (var i = 0; i < eventItems.length; i++) {
+        eventItems[i].style.display = 'block';
+      }
+    }
+  </script>
+
+</body>
+</html>
